@@ -45,25 +45,13 @@
           <p class="text-[#A6A6A6]">Unsplash</p>
         </div>
 
-<<<<<<< HEAD
-         
-     
-       <div class=" text-center">
-     <h2 class="text-4xl ml-30 text-center font-bold leading-tight text-slate-900 md:text-2xl" >More than 25,000 teams use Collabs</h2>
- 
-<div class="flex  ml-50 justify-center items-center gap-30 mt-6"> 
-    <!-- icon 1--> 
-    <div class="flex items-center gap-2">
-      <img src="../assets/Group 140.png" alt="" class="h-8 w-8  ">
-      <p class="text-[#A6A6A6]">Unsplash</p>
-    </div>
-=======
+  
         <!--icon 2 -->
         <div class="flex items-center gap-2">
           <img src="../assets/N.png" alt="" class="h-8 w-8">
           <p class="text-[#A6A6A6]">Notion</p>
         </div>
->>>>>>> fffb34e53f0045b1493e6e27b5a557b3249d0446
+ 
 
         <!--icon 3 -->
         <div class="flex items-center gap-2">
