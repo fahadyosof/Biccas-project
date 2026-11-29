@@ -13,6 +13,7 @@ export const routes = [
       { path: 'about', component: AboutView},
       { path: 'login', component: loginvew}
       
+
     ],
   },
 ]

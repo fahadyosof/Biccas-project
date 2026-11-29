@@ -7,10 +7,8 @@
 <Benifit/>
 <cards />
 <saying />
+ </template>
 
-
-
-</template>
 
 <script>
 import HeroSection from '../components/HeroSection.vue'
