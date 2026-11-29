@@ -16,13 +16,13 @@
       <!-- TODO: Later connect buttons to their sections -->
 
       <div class="flex flex-wrap items-center gap-3 sm:gap-4">
-        <BaseButton text="Get Started" />
+        <BaseButton text="Try free trial" />
 
         <img src="../assets/play.png" alt="" class="ml-1 h-6 w-6"/>  
 
         <BaseButton
           text="View Demo"
-          color="bg-white text-black "
+          color=" text-black "
         />  
       </div>
     </div>
@@ -45,11 +45,13 @@
           <p class="text-[#A6A6A6]">Unsplash</p>
         </div>
 
+  
         <!--icon 2 -->
         <div class="flex items-center gap-2">
           <img src="../assets/N.png" alt="" class="h-8 w-8">
           <p class="text-[#A6A6A6]">Notion</p>
         </div>
+ 
 
         <!--icon 3 -->
         <div class="flex items-center gap-2">

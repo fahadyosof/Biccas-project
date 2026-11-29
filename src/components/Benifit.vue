@@ -30,7 +30,9 @@
 
             <!-- Midig -->
             <div class="flex justify-center md:justify-end">
+                
                 <img src="../assets/Rectangle 48.png" alt="" class="w-full max-w-[480px]">
+              
             </div>
 
         </div>
