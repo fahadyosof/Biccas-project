@@ -34,6 +34,7 @@
           <p class="mt-5 text-lg leading-relaxed text-[#d8cdea] max-w-md">
             To keep connected with us please login with your personal information by email and password
           </p>
+          
         </div>
 
       </section>
