@@ -12,12 +12,12 @@
         <div class="flex flex-col gap-2">
 
           <div class="flex gap-1">
-            <img src="../assets/Sta 5.png" alt="">
-            <img src="../assets/Star 5.png" alt="">
-            <img src="../assets/Star 5.png" alt="">
-            <img src="../assets/Star 5.png" alt="">
-            <img src="../assets/Star 5.png" alt="">
-            <img src="../assets/Star 5.png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
           </div>
 
           <p>4.9 / 5 rating</p>
@@ -29,10 +29,10 @@
         <div class="flex flex-col gap-2">
 
           <div class="flex gap-1">
-            <img src="../assets/Star 5.png" alt="">
-            <img src="../assets/Star 5.png" alt="">
-            <img src="../assets/Star 5.png" alt="">
-            <img src="../assets/Star 5.png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star 5 (1).png" alt="">
             <img src="../assets/Star 9.png" alt="">
           </div>
 
