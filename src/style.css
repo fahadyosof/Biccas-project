@@ -1,10 +1,11 @@
 @import "tailwindcss";
 
-  /* body {
+   body {
   background: linear-gradient(180deg, #E3F4EB 0%, #F2FAF6 45%, #FFFFFF 100%);
-}
+  width: 100%;
+} 
 
 .btn-primary {
   background: #52BE95;
   color: #fff;
-}  */
+}  
