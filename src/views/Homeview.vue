@@ -5,10 +5,11 @@
   <!-- <Loginvew/> -->
 
   <features />
-  <Benifit />
-  <cards />
-  <saying />
-</template>
+<Benifit/>
+<cards />
+<saying />
+ </template>
+
 
 <script>
 import HeroSection from '../components/HeroSection.vue'
