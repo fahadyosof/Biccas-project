@@ -1,5 +1,7 @@
 
 <template>
+        <link rel="icon" type="image/png+xml" href="../assets/logo.svg" />
+
   <nav class="flex flex-col md:flex-row items-center justify-between px-4 md:px-8 py-5 text-[#1A1A1A] gap-5">
 
     <h1 class="text-5xl font-bold text-[#54BD95]">Biccas</h1>
@@ -16,7 +18,7 @@
 
       <router-link to="/">
         <BaseButton
-          text="Sign Up"
+          text="Sign In"
           color="bg-green-500 text-white hover:bg-green-600"
           size="px-5 py-2 text-sm"
         />
