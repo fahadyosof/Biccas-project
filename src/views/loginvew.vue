@@ -51,7 +51,7 @@
       >
 
         <form
-          class="w-full max-w-[408px]"
+          class="w-full max-w-[408px]"          
           @submit.prevent="handleLogin"
         >
 
