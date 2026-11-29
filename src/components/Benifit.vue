@@ -32,14 +32,7 @@
             <div class="flex justify-center md:justify-end">
                 
                 <img src="../assets/Rectangle 48.png" alt="" class="w-full max-w-[480px]">
-                <div class="rounded-md bg-white px-8 shadow-md">
-           <p class="text-sm text-gray-500 mt-2 ml-3 flex items-center justify-center">
-                Enter amount
-            </p>
-            <h2 class="text-xl font-semibold">
-                $450..00
-            </h2>
-        </div>
+              
             </div>
 
         </div>

@@ -12,6 +12,7 @@
         <div class="flex flex-col gap-2">
 
           <div class="flex gap-1">
+            <img src="../assets/Sta 5.png" alt="">
             <img src="../assets/Star 5.png" alt="">
             <img src="../assets/Star 5.png" alt="">
             <img src="../assets/Star 5.png" alt="">
