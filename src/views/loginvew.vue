@@ -2,17 +2,16 @@
 
 <div class="flex min-h-screen">
 
-  <!-- ================= LEFT SIDE ================= -->
+
   <section
     class="hidden lg:flex flex-col w-[44%] min-h-screen bg-blue-950 text-white px-10 py-11
            shadow-[14px_0_0_#d9d0ea] [border-top-right-radius:60%_100%] [border-bottom-right-radius:60%_100%]">
 
-    <!-- ✏️ Beddel logo-gan -->
+           
     <img src="../assets/logo.svg"
          alt="Logo" class="h-[70px] w-auto self-start ml-14">
 
-    <!-- ✏️ Beddel sawirka -->
-    <img src="../assets/illustration.svg""
+    <img src="../assets/illustration.svg"
          alt="Illustration" class="w-[270px] mt-9 ml-14 rounded-3xl">
 
 
@@ -26,7 +25,6 @@
     </div>
   </section>
 
-  <!-- ================= RIGHT SIDE ================= -->
   <section class="relative flex-1 flex justify-center items-start lg:items-center px-5 py-14">
 
     <form class="w-full max-w-[408px]" onsubmit="return false;">
