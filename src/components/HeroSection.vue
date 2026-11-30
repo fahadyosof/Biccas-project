@@ -18,7 +18,7 @@
       <div class="flex flex-wrap items-center gap-3 sm:gap-4">
         <BaseButton text="Try free trial" />
 
-        <img src="../assets/play.png" alt="" class="ml-1 h-6 w-6"/>  
+        <img src="../assets/Play.png" alt="" class="ml-1 h-6 w-6"/>  
 
         <BaseButton
           text="View Demo"
