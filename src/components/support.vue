@@ -48,7 +48,7 @@
 
   <!-- Publishing -->
   <div class="flex items-start gap-4">
-    <img src="../assets/vector.png" alt="" class=" bg-[#FFFFFF]  p-4 shadow-xl">
+    <img src="../assets/Vector.png" alt="" class=" bg-[#FFFFFF]  p-4 shadow-xl">
     <div>
       <span class="font-bold text-[#191A15]">Publishing</span>
       <p class="text-sm text-[#A6A6A6]">
@@ -70,7 +70,7 @@
   </div>
   <!-- Engagement -->
   <div class="flex items-start gap-4">
-    <img src="../assets/vector1.png" alt="" class="bg[#FFFFFF] p-4 shadow-xl">
+    <img src="../assets/Vector1.png" alt="" class="bg[#FFFFFF] p-4 shadow-xl">
     <div>
       <span class="font-bold text-[#191A15]">Engagement</span>
       <p class="text-sm text-[#A6A6A6 ]">
