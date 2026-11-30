@@ -19,11 +19,8 @@
         <BaseButton text="Try free trial" />
 
         <img src="../assets/Play.png" alt="" class="ml-1 h-6 w-6"/>  
-
-        <BaseButton
-          text="View Demo"
-          color=" text-black "
-        />  
+        <p>View Demo</p>
+         
       </div>
     </div>
 
