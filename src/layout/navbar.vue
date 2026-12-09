@@ -5,7 +5,7 @@
   <nav class="flex flex-col md:flex-row items-center justify-between px-4 md:px-8 py-5 text-[#1A1A1A] gap-5">
 
     <h1 class="text-5xl font-bold text-[#54BD95]">Biccas</h1>
-
+    <h6 class="text-sm text-gray-800">Shiine & Fahad</h6>
     <div class="flex flex-wrap items-center justify-center text-gray-400 text-xl gap-4 md:gap-8 lg:gap-12 md:mr-15">
 
       <router-link to="/" class="text-black">Home</router-link>
