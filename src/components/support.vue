@@ -12,12 +12,12 @@
         <div class="flex flex-col gap-2">
 
           <div class="flex gap-1">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 5 (1).png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star.png" alt="">
           </div>
 
           <p>4.9 / 5 rating</p>
@@ -29,11 +29,11 @@
         <div class="flex flex-col gap-2">
 
           <div class="flex gap-1">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 5 (1).png" alt="">
-            <img src="../assets/Star 9.png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star.png" alt="">
+            <img src="../assets/Star1.png" alt="">
           </div>
 
           <p>4.8 / 5 rating</p>
@@ -70,7 +70,7 @@
   </div>
   <!-- Engagement -->
   <div class="flex items-start gap-4">
-    <img src="../assets/Vector1.Png" alt="" class="bg[#FFFFFF] p-4 shadow-xl">
+    <img src="../assets/Vector1.png" alt="" class="bg[#FFFFFF] p-4 shadow-xl">
     <div>
       <span class="font-bold text-[#191A15]">Engagement</span>
       <p class="text-sm text-[#A6A6A6 ]">
