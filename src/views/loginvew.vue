@@ -188,7 +188,14 @@ export default {
   methods: {
     handleLogin() {
       this.message = 'Form-ka si sax ah ayaa loo buuxiyey.'
+    },
+    handlelogout() {
+      this.message = 'Waxaad si guul leh uga baxday akoonkaaga.'
+    },
+    showpassword() {
+      this.showPassword = !this.showPassword
     }
   }
 }
+
 </script>
